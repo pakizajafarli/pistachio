@@ -1,0 +1,115 @@
+
+section {
+    padding: 60px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.about_container {
+    width: 80%;           
+    max-width: 1200px;     
+    margin: 0 auto;       
+    display: flex;
+    flex-direction: column;
+    padding: 50px 60px;    
+    gap: 30px;
+    text-align: justify;   
+    background-color: #58794a;
+    border-radius: 15px;
+    color: #fcfbf1;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 10px 30px;
+}
+
+.about_container h1 {
+    color: #dbdad3;
+    font-size: 28px;
+    line-height: 1.4;
+    font-weight: 700;
+    margin: 0;
+    text-align: center;   
+}
+
+
+.about_container h1:last-of-type {
+    margin-top: 15px;
+    font-style: italic;     
+    color: #E6C594;      
+}
+
+.about_container p {
+    font-size: 16px;
+    line-height: 1.7;     
+    margin: 0;
+}
+
+
+.about_container p span {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 600;
+    color: #E6C594;        
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+/*--------------------------------------------------------------=-------media----------*/
+@media screen and (max-width: 1024px) {
+    .about_container {
+        width: 90%;
+        padding: 40px;
+        gap: 25px;
+    }
+
+    .about_container h1 {
+        font-size: 24px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .about_container {
+        padding: 35px 30px;
+        text-align: left;  
+        gap: 20px;
+    }
+
+    .about_container h1 {
+        font-size: 22px;
+    }
+
+    .about_container p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .about_container p span {
+        font-size: 18px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    section {
+        padding: 40px 0;
+    }
+
+    .about_container {
+        width: 92%;        
+        padding: 25px 20px;
+        border-radius: 12px;
+        gap: 15px;
+    }
+
+    .about_container h1 {
+        font-size: 19px;
+    }
+
+    .about_container p {
+        font-size: 14px;
+    }
+
+    .about_container p span {
+        font-size: 17px;
+    }
+}

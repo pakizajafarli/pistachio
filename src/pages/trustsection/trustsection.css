@@ -1,0 +1,143 @@
+
+section {
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+section > h1 {
+    font-size: 36px;
+    color: #203617;
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.container {
+    display: flex;
+    align-items: stretch; 
+    justify-content: center; 
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px; 
+}
+
+
+.container > div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 450px; 
+}
+
+.box {
+    background-color: #FDFBF7;
+    padding: 45px 50px; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px; 
+    box-shadow: rgba(100, 100, 111, 0.08) 0px 7px 29px 0px;
+    transition: all 0.3s ease;
+    width: 100%;
+    gap: 25px;
+}
+
+.box h6 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+    font-weight: 500;
+}
+
+.box h6 svg {
+    color: #567d46;
+    font-size: 24px; 
+    flex-shrink: 0;
+}
+
+.box:hover {
+    transform: translateY(-6px);
+    background-color: #f4faee;
+    border-color: #ccebc1;
+}
+
+.box:hover h6 {
+    color: #203617;
+}
+
+.box:hover h6 svg {
+    color: #7d4652;
+}
+
+/* *--------------------------------------------------------------------------media--------*/
+@media screen and (max-width: 1024px) {
+    .container {
+        width: 90%;
+        gap: 30px;
+    }
+
+    .box {
+        padding: 35px 40px;
+    }
+
+    .box h6 {
+        font-size: 16px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column; 
+        align-items: center;
+        gap: 25px;
+    }
+
+    .container > div {
+        max-width: 500px; 
+    }
+
+    section > h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    section {
+        padding: 50px 0;
+    }
+
+    section > h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .box {
+        padding: 30px 25px;
+        gap: 20px;
+    }
+
+    .box h6 {
+        font-size: 15px;
+        gap: 12px;
+    }
+
+    .box h6 svg {
+        font-size: 20px;
+    }
+}

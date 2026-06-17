@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+      background-color: #fcfbf1;
+}
+section {
+    width: 100%;
+    padding: 100px 0;
+    gap: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fcfbf1;
+
+}
+
+
+h1 {
+
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Dancing Script", cursive;
+    color: #7d4652;
+}
+h6 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.2rem;
+    font-family: 'italic';
+    color: #4c703e;
+}
+h2 {
+    font-size: 1.5rem;
+    color: #35492c;
+}
+h4 {
+    font-size: 1.1rem;
+    color: #5e854f;
+}
+h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #35492c;
+}
+span{
+     font-size: 1rem;
+    color: #35492c;
+    
+}

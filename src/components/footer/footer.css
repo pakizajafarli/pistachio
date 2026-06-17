@@ -1,0 +1,149 @@
+.section-footer {
+    width: 100%; 
+    display: flex;             
+    justify-content: center;   
+    align-items: center;
+    box-sizing: border-box;
+    padding: 25px;
+    border-top: #e3f7db ;
+
+}
+
+.footer_container {
+    width:95%;
+    max-width: 1200px;
+    margin: 0 auto;           
+    padding: 60px;
+    display: flex;
+    align-items: flex-start;  
+    justify-content: space-around;  
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+.footer-box {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px; 
+    flex: 1;                 
+}
+
+.footer-box h3 {
+    font-size: 20px;
+    color: #203617;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+
+.footer-box span, 
+.footer-box span a {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+
+.footer-box span a:hover {
+    color: #567d46;
+}
+
+
+.footer-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #555;
+}
+
+.footer-icon svg {
+    font-size: 20px;
+    color: #567d46;  
+    flex-shrink: 0;
+}
+
+.footer-icon a {
+    display: flex;
+    align-items: center;
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-icon a:hover {
+    color: #7db34b;
+}
+
+
+hr {
+    color:  #bce7ab;
+    width: 100%;
+}
+h5{
+    text-align: center;
+    color: #555;
+    font-size: 0.8rem;
+}
+
+/* ---------------------------------------- ----------------------------------------media*/
+@media screen and (max-width: 1024px) {
+    .footer_container {
+        width: 92%;
+        padding: 50px 0;
+        gap: 30px;
+    }
+
+    .footer-box h3 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer_container {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;     
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .footer-box {
+        align-items: center;    
+        width: 100%;
+    }
+
+    .footer-box:first-child .footer-icon {
+        justify-content: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .footer_container {
+        padding: 35px 0;
+        gap: 35px;
+    }
+
+    .footer-box h3 {
+        font-size: 17px;
+        margin-bottom: 5px;
+    }
+
+    .footer-box span, 
+    .footer-box span a,
+    .footer-icon {
+        font-size: 14px; 
+    }
+
+    .footer-icon {
+        gap: 10px;
+    }
+}
